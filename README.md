@@ -45,3 +45,7 @@ HTML: A readable report designed to make scan results easy to navigate and under
 JSON: A structured output format that can be used for further analysis or integration with other tools.
 
 Reports contain detailed findings, including vulnerability type, severity, affected URLs, parameters, payloads, and recommended remediation steps to help developers understand and fix identified security issues.
+
+## Disclaimer
+This project is created for educational purposes and security research. Do not use it for malicious activities 
+Only scan web applications that you own or have explicit permission to test. The developers are not responsible for any misuse of this tool.
