@@ -1,6 +1,5 @@
 # VUNTER
 
-
 VUNTER is a Python-based web vulnerability scanner designed to help identify common security issues in web applications through automated testing.
 
 ## Features
