@@ -36,3 +36,10 @@ python main.py --help
 
 <img width="1336" height="621" alt="Vunter" src="https://github.com/user-attachments/assets/364bf337-5dc4-4d7a-b348-beb995a898d4" />
 <img width="1231" height="604" alt="17" src="https://github.com/user-attachments/assets/88f1ec69-c8ff-4966-b164-f90cc3b8003e" />
+
+##Reports
+
+VUNTER generates two report formats:
+
+HTML: A readable report designed to make scan results easy to navigate and understand.
+JSON: A structured output format that can be used for further analysis or integration with other tools.
