@@ -15,6 +15,13 @@ VUNTER is a Python-based web vulnerability scanner designed to help identify com
 - **False Positive Reduction:** Uses different verification and confirmation techniques to improve detection accuracy and reduce false positives.
 - **Customizable Scanning:** Provides several command-line options to control and customize the scanning process.
 - **Report Generation:** Generates detailed reports in HTML and JSON formats.
+- 
+## Installation
+Clone the repository and navigate to the project directory:
+
+```bash
+git clone https://github.com/USERNAME/VUNTER.git
+cd VUNTER
 
 <img width="1336" height="621" alt="Vunter" src="https://github.com/user-attachments/assets/364bf337-5dc4-4d7a-b348-beb995a898d4" />
 <img width="1231" height="604" alt="17" src="https://github.com/user-attachments/assets/88f1ec69-c8ff-4966-b164-f90cc3b8003e" />
