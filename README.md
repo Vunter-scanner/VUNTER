@@ -4,6 +4,7 @@ Automated Web Vulnerability Scanner
 VUNTER is a Python-based web vulnerability scanner designed to help identify common security issues in web applications through automated testing.
 
 ## Features
+
 - **Web Crawling:** Automatically explores web applications and collects URLs and relevant information.
 - **SQL Injection Detection:** Tests for SQL injection vulnerabilities using error-based, boolean-based, time-based, and UNION-based techniques.
 - **SQL Login Bypass Detection:** Identifies potential authentication bypass vulnerabilities caused by improper SQL query handling.
@@ -15,8 +16,9 @@ VUNTER is a Python-based web vulnerability scanner designed to help identify com
 - **False Positive Reduction:** Uses different verification and confirmation techniques to improve detection accuracy and reduce false positives.
 - **Customizable Scanning:** Provides several command-line options to control and customize the scanning process.
 - **Report Generation:** Generates detailed reports in HTML and JSON formats.
-- 
+
 ## Installation
+
 Clone the repository and navigate to the project directory:
 
 ```bash
@@ -26,6 +28,11 @@ cd VUNTER
 ## Install the required dependencies:
 ```bash
 pip install -r requirements.txt
+```
+## Verify the installation
+
+```bash
+python main.py --help
 ```
 
 <img width="1336" height="621" alt="Vunter" src="https://github.com/user-attachments/assets/364bf337-5dc4-4d7a-b348-beb995a898d4" />
