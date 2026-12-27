@@ -43,3 +43,5 @@ VUNTER generates two report formats:
 
 HTML: A readable report designed to make scan results easy to navigate and understand.
 JSON: A structured output format that can be used for further analysis or integration with other tools.
+
+Reports contain detailed findings, including vulnerability type, severity, affected URLs, parameters, payloads, and recommended remediation steps to help developers understand and fix identified security issues.
