@@ -22,6 +22,7 @@ Clone the repository and navigate to the project directory:
 
 ```bash
 git clone https://github.com/Vunter-scanner/VUNTER
+
 cd VUNTER 
 ```
 ## Install the required dependencies:
